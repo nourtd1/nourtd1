@@ -1,7 +1,7 @@
 <a href="https://nourdevtd.chariinfo.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp" />
-    <img width="100%" src="assets/banner-light.webp" alt="Annour Mahamat Abdoulaye. Software Engineer, Mobile and Full-Stack. 5 apps live on the App Store, 8,000+ users on Google Play." />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png" />
+    <img width="100%" src="assets/banner.webp" alt="Annour Mahamat Abdoulaye, Software Engineer, Mobile and Full-Stack. Offline-first apps for African markets: 5 apps live on the App Store, 8,000+ users on Google Play. Animated map of Africa with sync pulses travelling from Gisenyi, Rwanda." />
   </picture>
 </a>
 

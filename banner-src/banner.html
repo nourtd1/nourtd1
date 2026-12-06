@@ -1,0 +1,83 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:S;src:url(schibsted-latin.woff2) format('woff2');font-weight:400 900}
+html,body{margin:0;width:1280px;height:400px;overflow:hidden;background:#0b0d12}
+#c{position:absolute;inset:0;width:1280px;height:400px}
+.t{position:absolute;left:72px;top:0;height:400px;display:flex;flex-direction:column;justify-content:center;font-family:S,Arial,sans-serif;color:#eef0f4}
+.k{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#8293ff;display:flex;align-items:center;gap:12px}
+.k i{display:block;width:28px;height:2px;background:#8293ff}
+h1{margin:18px 0 0;font-size:62px;line-height:.98;font-weight:800;letter-spacing:-.035em}
+h1 span{color:#8293ff}
+p{margin:18px 0 0;font-size:19px;line-height:1.45;color:#a3aab7;max-width:470px}
+.m{display:flex;gap:30px;margin-top:26px}
+.m div{border-left:2px solid #262b33;padding-left:12px}
+.m b{display:block;font-size:22px;font-weight:800;letter-spacing:-.01em;color:#eef0f4}
+.m span{font-size:12.5px;color:#a3aab7;letter-spacing:.01em}
+</style></head><body>
+<canvas id="c" width="2560" height="800"></canvas>
+<div class="t">
+  <div class="k"><i></i>Software Engineer · Mobile &amp; Full-Stack</div>
+  <h1>Annour Mahamat<br><span>Abdoulaye</span></h1>
+  <p>Offline-first apps for African markets, shipped from first sketch to the App Store.</p>
+  <div class="m"><div><b>5 apps</b><span>live on the App Store</span></div><div><b>8,000+</b><span>users on Google Play</span></div><div><b>4.9<svg width="17" height="17" viewBox="0 0 24 24" style="margin-left:3px;vertical-align:-1px"><path fill="#e8a317" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg></b><span>top store rating</span></div></div>
+</div>
+<script src="map.js"></script>
+<script>
+const cv=document.getElementById('c'), g=cv.getContext('2d'); g.scale(2,2);
+const M=window.MAP, home=M.cities["Gisenyi"];
+const targets=Object.entries(M.cities).filter(([k])=>k!=="Gisenyi");
+const TAU=Math.PI*2;
+function hash(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+// arc control points: bow away from the map centre for a gentle curve
+const arcs=targets.map(([name,[x,y]],i)=>{const mx=(home[0]+x)/2,my=(home[1]+y)/2,dx=x-home[0],dy=y-home[1],len=Math.hypot(dx,dy);
+  const bow=Math.min(70,len*0.32);return {name,x,y,cx:mx+(-dy/len)*bow*(i%2?1:-1)*-1, cy:my-(Math.abs(dx/len))*bow, len, phase:i/targets.length}});
+function qb(a,t){const u=1-t;return [u*u*home[0]+2*u*t*a.cx+t*t*a.x, u*u*home[1]+2*u*t*a.cy+t*t*a.y]}
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+window.draw=function(t){ // t in [0,1), loops seamlessly
+  g.clearRect(0,0,1280,400);
+  // background: deep ground with a cobalt bloom behind the map
+  g.fillStyle="#0b0d12";g.fillRect(0,0,1280,400);
+  let gr=g.createRadialGradient(1080,210,10,1080,210,420);gr.addColorStop(0,"rgba(43,69,224,0.20)");gr.addColorStop(1,"rgba(43,69,224,0)");g.fillStyle=gr;g.fillRect(0,0,1280,400);
+  // left fade so text stays clean
+  let lf=g.createLinearGradient(0,0,980,0);lf.addColorStop(0,"rgba(11,13,18,1)");lf.addColorStop(.45,"rgba(11,13,18,.92)");lf.addColorStop(.8,"rgba(11,13,18,.45)");lf.addColorStop(1,"rgba(11,13,18,0)");
+  // faint grid
+  g.strokeStyle="rgba(255,255,255,0.035)";g.lineWidth=1;
+  for(let x=0;x<=1280;x+=40){g.beginPath();g.moveTo(x+.5,0);g.lineTo(x+.5,400);g.stroke()}
+  for(let y=0;y<=400;y+=40){g.beginPath();g.moveTo(0,y+.5);g.lineTo(1280,y+.5);g.stroke()}
+  g.fillStyle=lf;g.fillRect(0,0,980,400);
+  // dots, with a slow shimmer wave sweeping west to east
+  for(let i=0;i<M.dots.length;i++){const [x,y,hl]=M.dots[i];
+    const wave=0.5+0.5*Math.sin(TAU*(t - (x-812)/380) + hash(i)*0.8);
+    const tw=0.5+0.5*Math.sin(TAU*(2*t+hash(i+9)));
+    let a=hl?0.55+0.35*wave:0.13+0.20*wave*wave+0.06*tw;
+    g.fillStyle=hl?`rgba(130,147,255,${a})`:`rgba(196,204,230,${a})`;
+    g.beginPath();g.arc(x,y,hl?1.55:1.25,0,TAU);g.fill();}
+  // static faint arcs
+  g.lineWidth=1;g.strokeStyle="rgba(130,147,255,0.16)";
+  for(const a of arcs){g.beginPath();g.moveTo(home[0],home[1]);g.quadraticCurveTo(a.cx,a.cy,a.x,a.y);g.stroke();}
+  // travelling sync pulses
+  const TRAVEL=0.42;
+  for(const a of arcs){
+    let p=((t-a.phase)%1+1)%1; // time since this arc's launch
+    if(p<TRAVEL){const s=ease(p/TRAVEL);
+      // trail
+      const N=26;for(let k=0;k<N;k++){const tt=s-k*0.012;if(tt<0)break;const [px,py]=qb(a,tt);const al=(1-k/N);
+        g.fillStyle=`rgba(154,168,255,${0.85*al*al})`;g.beginPath();g.arc(px,py,2.1*(1-k/N)+0.4,0,TAU);g.fill();}
+      const [hx,hy]=qb(a,s);let hg=g.createRadialGradient(hx,hy,0,hx,hy,10);hg.addColorStop(0,"rgba(220,226,255,0.95)");hg.addColorStop(1,"rgba(130,147,255,0)");
+      g.fillStyle=hg;g.beginPath();g.arc(hx,hy,10,0,TAU);g.fill();
+    }
+    // arrival flash at the destination
+    const q=p-TRAVEL; let r=0,al=0; if(q>=0&&q<0.22){const e=q/0.22;r=3+16*e;al=0.7*(1-e);}
+    if(al>0){g.strokeStyle=`rgba(130,147,255,${al})`;g.lineWidth=1.5;g.beginPath();g.arc(a.x,a.y,r,0,TAU);g.stroke();}
+    const lit=(q>=0&&q<0.5)?1-(q/0.5):0;
+    g.fillStyle=`rgba(${200+55*lit|0},${208+47*lit|0},255,${0.55+0.45*lit})`;g.beginPath();g.arc(a.x,a.y,2.4+1.2*lit,0,TAU);g.fill();
+  }
+  // home node: Gisenyi, with two expanding rings per loop
+  for(let k=0;k<2;k++){const e=((t*2+k*0.5)%1);g.strokeStyle=`rgba(130,147,255,${0.55*(1-e)})`;g.lineWidth=1.6;g.beginPath();g.arc(home[0],home[1],5+28*e,0,TAU);g.stroke();}
+  let hg=g.createRadialGradient(home[0],home[1],0,home[0],home[1],14);hg.addColorStop(0,"rgba(255,255,255,1)");hg.addColorStop(.35,"rgba(154,168,255,.9)");hg.addColorStop(1,"rgba(130,147,255,0)");
+  g.fillStyle=hg;g.beginPath();g.arc(home[0],home[1],14,0,TAU);g.fill();
+  // label
+  g.font="600 11px S, Arial";const lw=g.measureText("Gisenyi, Rwanda").width;const lx=home[0]+15,ly=home[1]-10;g.fillStyle="rgba(11,13,18,0.82)";g.strokeStyle="rgba(130,147,255,0.45)";g.lineWidth=1;g.beginPath();g.roundRect(lx,ly,lw+14,20,10);g.fill();g.stroke();g.fillStyle="#eef0f4";g.textAlign="left";g.fillText("Gisenyi, Rwanda",lx+7,ly+14);
+};
+document.fonts.ready.then(()=>{draw(0);document.body.dataset.ready=1});
+</script></body></html>

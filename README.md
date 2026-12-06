@@ -91,13 +91,9 @@ Software engineer from Chad, based in Gisenyi, Rwanda. CTO at [Steeven Institute
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs&theme=light" height="40" alt="TypeScript, React and React Native, Next.js, Tailwind CSS, Node.js" />
-&nbsp;
-<img src="https://skillicons.dev/icons?i=supabase,postgres,sqlite,firebase&theme=light" height="40" alt="Supabase, PostgreSQL, SQLite, Firebase" />
-&nbsp;
-<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi&theme=light" height="40" alt="Python, PyTorch, FastAPI" />
-&nbsp;
-<img src="https://skillicons.dev/icons?i=git,githubactions,vercel,figma&theme=light" height="40" alt="Git, GitHub Actions, Vercel, Figma" />
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,supabase,postgres,sqlite,firebase,python,pytorch,fastapi,git,githubactions,vercel,figma&perline=16" height="44" alt="TypeScript, React and React Native, Next.js, Tailwind CSS, Node.js, Supabase, PostgreSQL, SQLite, Firebase, Python, PyTorch, FastAPI, Git, GitHub Actions, Vercel, Figma" />
+</p>
 
 <sub>Also Expo, EAS, RevenueCat, MTN MoMo and Airtel Money APIs, ONNX Runtime, ESP32 firmware in C++.</sub>
 

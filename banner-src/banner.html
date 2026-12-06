@@ -4,22 +4,14 @@
 html,body{margin:0;width:1280px;height:400px;overflow:hidden;background:#0b0d12}
 #c{position:absolute;inset:0;width:1280px;height:400px}
 .t{position:absolute;left:72px;top:0;height:400px;display:flex;flex-direction:column;justify-content:center;font-family:S,Arial,sans-serif;color:#eef0f4}
-.k{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#8293ff;display:flex;align-items:center;gap:12px}
-.k i{display:block;width:28px;height:2px;background:#8293ff}
-h1{margin:18px 0 0;font-size:62px;line-height:.98;font-weight:800;letter-spacing:-.035em}
+h1{margin:0;font-size:84px;line-height:.94;font-weight:800;letter-spacing:-.038em}
 h1 span{color:#8293ff}
-p{margin:18px 0 0;font-size:19px;line-height:1.45;color:#a3aab7;max-width:470px}
-.m{display:flex;gap:30px;margin-top:26px}
-.m div{border-left:2px solid #262b33;padding-left:12px}
-.m b{display:block;font-size:22px;font-weight:800;letter-spacing:-.01em;color:#eef0f4}
-.m span{font-size:12.5px;color:#a3aab7;letter-spacing:.01em}
+p{margin:26px 0 0;font-size:23px;line-height:1.4;color:#a3aab7}
 </style></head><body>
 <canvas id="c" width="2560" height="800"></canvas>
 <div class="t">
-  <div class="k"><i></i>Software Engineer · Mobile &amp; Full-Stack</div>
   <h1>Annour Mahamat<br><span>Abdoulaye</span></h1>
-  <p>Offline-first apps for African markets, shipped from first sketch to the App Store.</p>
-  <div class="m"><div><b>5 apps</b><span>live on the App Store</span></div><div><b>8,000+</b><span>users on Google Play</span></div><div><b>4.9<svg width="17" height="17" viewBox="0 0 24 24" style="margin-left:3px;vertical-align:-1px"><path fill="#e8a317" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg></b><span>top store rating</span></div></div>
+  <p>Software engineer shipping offline-first apps<br>for African markets, from sketch to store.</p>
 </div>
 <script src="map.js"></script>
 <script>
@@ -47,11 +39,11 @@ window.draw=function(t){ // t in [0,1), loops seamlessly
   g.fillStyle=lf;g.fillRect(0,0,980,400);
   // dots, with a slow shimmer wave sweeping west to east
   for(let i=0;i<M.dots.length;i++){const [x,y,hl]=M.dots[i];
-    const wave=0.5+0.5*Math.sin(TAU*(t - (x-812)/380) + hash(i)*0.8);
+    const wave=0.5+0.5*Math.sin(TAU*(t - (x-784)/440) + hash(i)*0.8);
     const tw=0.5+0.5*Math.sin(TAU*(2*t+hash(i+9)));
-    let a=hl?0.55+0.35*wave:0.13+0.20*wave*wave+0.06*tw;
+    let a=hl?0.62+0.33*wave:0.16+0.24*wave*wave+0.06*tw;
     g.fillStyle=hl?`rgba(130,147,255,${a})`:`rgba(196,204,230,${a})`;
-    g.beginPath();g.arc(x,y,hl?1.55:1.25,0,TAU);g.fill();}
+    g.beginPath();g.arc(x,y,hl?2.0:1.65,0,TAU);g.fill();}
   // static faint arcs
   g.lineWidth=1;g.strokeStyle="rgba(130,147,255,0.16)";
   for(const a of arcs){g.beginPath();g.moveTo(home[0],home[1]);g.quadraticCurveTo(a.cx,a.cy,a.x,a.y);g.stroke();}
@@ -70,14 +62,14 @@ window.draw=function(t){ // t in [0,1), loops seamlessly
     const q=p-TRAVEL; let r=0,al=0; if(q>=0&&q<0.22){const e=q/0.22;r=3+16*e;al=0.7*(1-e);}
     if(al>0){g.strokeStyle=`rgba(130,147,255,${al})`;g.lineWidth=1.5;g.beginPath();g.arc(a.x,a.y,r,0,TAU);g.stroke();}
     const lit=(q>=0&&q<0.5)?1-(q/0.5):0;
-    g.fillStyle=`rgba(${200+55*lit|0},${208+47*lit|0},255,${0.55+0.45*lit})`;g.beginPath();g.arc(a.x,a.y,2.4+1.2*lit,0,TAU);g.fill();
+    g.fillStyle=`rgba(${200+55*lit|0},${208+47*lit|0},255,${0.55+0.45*lit})`;g.beginPath();g.arc(a.x,a.y,3+1.6*lit,0,TAU);g.fill();
   }
   // home node: Gisenyi, with two expanding rings per loop
   for(let k=0;k<2;k++){const e=((t*2+k*0.5)%1);g.strokeStyle=`rgba(130,147,255,${0.55*(1-e)})`;g.lineWidth=1.6;g.beginPath();g.arc(home[0],home[1],5+28*e,0,TAU);g.stroke();}
   let hg=g.createRadialGradient(home[0],home[1],0,home[0],home[1],14);hg.addColorStop(0,"rgba(255,255,255,1)");hg.addColorStop(.35,"rgba(154,168,255,.9)");hg.addColorStop(1,"rgba(130,147,255,0)");
   g.fillStyle=hg;g.beginPath();g.arc(home[0],home[1],14,0,TAU);g.fill();
   // label
-  g.font="600 11px S, Arial";const lw=g.measureText("Gisenyi, Rwanda").width;const lx=home[0]+15,ly=home[1]-10;g.fillStyle="rgba(11,13,18,0.82)";g.strokeStyle="rgba(130,147,255,0.45)";g.lineWidth=1;g.beginPath();g.roundRect(lx,ly,lw+14,20,10);g.fill();g.stroke();g.fillStyle="#eef0f4";g.textAlign="left";g.fillText("Gisenyi, Rwanda",lx+7,ly+14);
+  g.font="600 14px S, Arial";const lw=g.measureText("Gisenyi, Rwanda").width;const lx=home[0]+15,ly=home[1]-10;g.fillStyle="rgba(11,13,18,0.82)";g.strokeStyle="rgba(130,147,255,0.45)";g.lineWidth=1;g.beginPath();g.roundRect(lx,ly-3,lw+18,25,12.5);g.fill();g.stroke();g.fillStyle="#eef0f4";g.textAlign="left";g.fillText("Gisenyi, Rwanda",lx+9,ly+14);
 };
 document.fonts.ready.then(()=>{draw(0);document.body.dataset.ready=1});
 </script></body></html>

@@ -10,9 +10,9 @@
   &nbsp;&middot;&nbsp;
   <a href="https://www.linkedin.com/in/annour-mahamat-abdoulaye-a799ba310">LinkedIn</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://apps.apple.com/vn/developer/mahamat-abdoulaye-annour/id1867114715">App Store</a>
+  <a href="https://apps.apple.com/vn/developer/mahamat-abdoulaye-annour/id1867114715">App&nbsp;Store</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://play.google.com/store/apps/developer?id=Nourdevtd">Google Play</a>
+  <a href="https://play.google.com/store/apps/developer?id=Nourdevtd">Google&nbsp;Play</a>
   &nbsp;&middot;&nbsp;
   <a href="https://youtube.com/@callme_nour">YouTube</a>
   &nbsp;&middot;&nbsp;
@@ -29,15 +29,13 @@ Software engineer from Chad, based in Gisenyi, Rwanda. CTO at [Steeven Institute
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/nourtd1/sentiwatt-showcase"><img src="assets/work/sentiwatt.webp" alt="Sentiwatt mobile app: machine health dashboard, machine list and alerts" /></a>
-      <p><strong>Sentiwatt</strong></p>
-      <p>AI predictive maintenance for industrial machines. ESP32-S3 sensors, a 1D CNN and an autoencoder served in under 50 ms, a Next.js dashboard and a technician app.</p>
+      <p>Predicts industrial machine failures from vibration and sound, with an ONNX model answering in under 50&nbsp;ms.</p>
       <p><sub>React Native · Next.js · PyTorch → ONNX · FastAPI · Supabase · ESP32</sub></p>
       <p><a href="https://apps.apple.com/vn/app/sentiwatt/id6835165389">App Store</a> &nbsp;·&nbsp; <a href="https://sentiwatt-web.vercel.app/login">Web</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/sentiwatt-showcase">Case study</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/nourtd1/rently-showcase"><img src="assets/work/rently.webp" alt="Pro Rently app: listing creation, home feed and office listings" /></a>
-      <p><strong>Pro Rently</strong></p>
-      <p>Rental marketplace for Kigali and Gisenyi with no brokers: verified landlords, voice translation in four languages, map search and MoMo payments.</p>
+      <p>Broker-free rentals in Kigali and Gisenyi: verified landlords, voice translation in four languages, MoMo payments.</p>
       <p><sub>React Native · Expo · Supabase · Google Maps · MTN MoMo</sub></p>
       <p><a href="https://apps.apple.com/vn/app/pro-rently/id6760939926">App Store</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/rently-showcase">Case study</a></p>
     </td>
@@ -45,15 +43,13 @@ Software engineer from Chad, based in Gisenyi, Rwanda. CTO at [Steeven Institute
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/nourtd1/quickbill-showcase"><img src="assets/work/quickbill.webp" alt="QuickBill app: onboarding and revenue dashboard" /></a>
-      <p><strong>QuickBill</strong></p>
-      <p>Offline-first invoicing and mini-CRM for small sellers. SQLite on the device, synced to Supabase, invoices shared as PDF on WhatsApp. My Harvard CS50x final project.</p>
+      <p>Invoicing that works offline and syncs when the network returns. My Harvard CS50x final project.</p>
       <p><sub>React Native · Expo · SQLite · Supabase</sub></p>
       <p><a href="https://apps.apple.com/vn/app/quickbill-offline-invoices/id6761717499">App Store</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/quickbill-showcase">Case study</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/nourtd1/tauxlive-showcase"><img src="assets/work/tauxlive.webp" alt="TauxLive app: rate history, transfer fee comparison and converter" /></a>
-      <p><strong>TauxLive</strong></p>
-      <p>Currency converter for 31 currencies with official and parallel market rates side by side, and a Mobile Money transfer fee comparator.</p>
+      <p>Official and parallel exchange rates side by side, with a Mobile Money transfer fee comparator.</p>
       <p><sub>React Native · Expo · SQLite · Supabase Edge Functions · RevenueCat</sub></p>
       <p><a href="https://apps.apple.com/vn/app/tauxlive/id6805797904">App Store</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/tauxlive-showcase">Case study</a></p>
     </td>
@@ -61,22 +57,20 @@ Software engineer from Chad, based in Gisenyi, Rwanda. CTO at [Steeven Institute
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/nourtd1/chadito-showcase"><img src="assets/work/chadito.webp" alt="Chadito app: listings, home categories and favorites" /></a>
-      <p><strong>Chadito</strong></p>
-      <p>Classifieds marketplace for Chad: cars, housing, jobs and local services, with real-time chat and verified sellers. 4.9★ and 500+ installs on Google Play.</p>
+      <p>Chad's classifieds marketplace with real-time chat and verified sellers, rated 4.9 on Google Play.</p>
       <p><sub>React Native · Expo · TypeScript · Firebase</sub></p>
       <p><a href="https://apps.apple.com/vn/app/chadito/id6757854742">App Store</a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=com.chadito.app">Google Play</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/chadito-showcase">Case study</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://autoclaim-ai-tan.vercel.app"><img src="assets/work/autoclaim.webp" alt="AutoClaim AI dashboard with claims pipeline and live feed" /></a>
-      <p><strong>AutoClaim AI</strong></p>
-      <p>Insurance claims automation: Claude agents extract and score each claim, UiPath Maestro orchestrates, humans review only the hard cases. UiPath AgentHack 2026.</p>
+      <p>Claude agents extract and score insurance claims; people review only the hard cases. UiPath AgentHack 2026.</p>
       <p><sub>Next.js · TypeScript · Claude API · UiPath Maestro · Turso</sub></p>
       <p><a href="https://autoclaim-ai-tan.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/AutoClaim-AI">Code</a></p>
     </td>
   </tr>
 </table>
 
-**Also shipped:** [Cheikh Ahmad Al-Nour](https://github.com/nourtd1/cheikh-ahmad-al-nour-showcase), an Islamic lectures app with 8,000+ users and 4.8★ on Google Play · [ARTS](https://github.com/nourtd1/ARTS), audit recommendation tracking for the Rwanda Revenue Authority · [AgriScan AI](https://github.com/nourtd1/agriscan-ai), crop-disease detection with agronomist review · [ProofHire](https://github.com/nourtd1/proofhire-frontend), AI talent screening.
+**Also shipped:** [Cheikh Ahmad Al-Nour](https://github.com/nourtd1/cheikh-ahmad-al-nour-showcase), an Islamic lectures app with 8,000+ users, rated 4.8 on Google Play · [ARTS](https://github.com/nourtd1/ARTS), audit recommendation tracking for the Rwanda Revenue Authority · [AgriScan AI](https://github.com/nourtd1/agriscan-ai), crop-disease detection with agronomist review · [ProofHire](https://github.com/nourtd1/proofhire-frontend), AI talent screening.
 
 ## Open source
 

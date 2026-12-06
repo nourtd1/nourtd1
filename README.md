@@ -1,128 +1,119 @@
-<div align="center">
+<a href="https://nourdevtd.chariinfo.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp" />
+    <img width="100%" src="assets/banner-light.webp" alt="Annour Mahamat Abdoulaye. Software Engineer, Mobile and Full-Stack. 5 apps live on the App Store, 8,000+ users on Google Play." />
+  </picture>
+</a>
 
-# Annour Mahamat Abdoulaye
+<p align="center">
+  <a href="https://nourdevtd.chariinfo.com/"><strong>nourdevtd.chariinfo.com</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/annour-mahamat-abdoulaye-a799ba310">LinkedIn</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://apps.apple.com/vn/developer/mahamat-abdoulaye-annour/id1867114715">App Store</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://play.google.com/store/apps/developer?id=Nourdevtd">Google Play</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://youtube.com/@callme_nour">YouTube</a>
+  &nbsp;&middot;&nbsp;
+  <a href="mailto:nourdevtd@gmail.com">Email</a>
+</p>
 
-### Software Engineer · Mobile & Full-Stack · Tech Educator
+I build mobile and web products for African markets and take them all the way to the stores: offline-first so they work on unreliable networks, secure by default with Row Level Security, and paid for the way people actually pay, with mobile money.
 
-📍 Gisenyi, Rwanda &nbsp;|&nbsp; 🇹🇩 Originally from Chad &nbsp;|&nbsp; 🎓 Final-year Software Engineering @ ULK
+Software engineer from Chad, based in Gisenyi, Rwanda. CTO at [Steeven Institute](https://www.steeveninstitute.org/en), engineering lead and trainer at [@ChadNova](https://github.com/ChadNova), co-founder of Chadito. Final-year Software Engineering student at ULK.
 
-**Publishing as:** `Mahamat Abdoulaye Annour` (Apple) · `Nourdevtd` (Google Play)
+## Selected work
 
-[![Hire Me](https://img.shields.io/badge/Hire_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nourdevtd@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annour-mahamat-abdoulaye-a799ba310)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://nourdevtd.chariinfo.com/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@callme_nour)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nourtd1/sentiwatt-showcase"><img src="assets/work/sentiwatt.webp" alt="Sentiwatt mobile app: machine health dashboard, machine list and alerts" /></a>
+      <p><strong>Sentiwatt</strong></p>
+      <p>AI predictive maintenance for industrial machines. ESP32-S3 sensors, a 1D CNN and an autoencoder served in under 50 ms, a Next.js dashboard and a technician app.</p>
+      <p><sub>React Native · Next.js · PyTorch → ONNX · FastAPI · Supabase · ESP32</sub></p>
+      <p><a href="https://apps.apple.com/vn/app/sentiwatt/id6835165389">App Store</a> &nbsp;·&nbsp; <a href="https://sentiwatt-web.vercel.app/login">Web</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/sentiwatt-showcase">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nourtd1/rently-showcase"><img src="assets/work/rently.webp" alt="Pro Rently app: listing creation, home feed and office listings" /></a>
+      <p><strong>Pro Rently</strong></p>
+      <p>Rental marketplace for Kigali and Gisenyi with no brokers: verified landlords, voice translation in four languages, map search and MoMo payments.</p>
+      <p><sub>React Native · Expo · Supabase · Google Maps · MTN MoMo</sub></p>
+      <p><a href="https://apps.apple.com/vn/app/pro-rently/id6760939926">App Store</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/rently-showcase">Case study</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nourtd1/quickbill-showcase"><img src="assets/work/quickbill.webp" alt="QuickBill app: onboarding and revenue dashboard" /></a>
+      <p><strong>QuickBill</strong></p>
+      <p>Offline-first invoicing and mini-CRM for small sellers. SQLite on the device, synced to Supabase, invoices shared as PDF on WhatsApp. My Harvard CS50x final project.</p>
+      <p><sub>React Native · Expo · SQLite · Supabase</sub></p>
+      <p><a href="https://apps.apple.com/vn/app/quickbill-offline-invoices/id6761717499">App Store</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/quickbill-showcase">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nourtd1/tauxlive-showcase"><img src="assets/work/tauxlive.webp" alt="TauxLive app: rate history, transfer fee comparison and converter" /></a>
+      <p><strong>TauxLive</strong></p>
+      <p>Currency converter for 31 currencies with official and parallel market rates side by side, and a Mobile Money transfer fee comparator.</p>
+      <p><sub>React Native · Expo · SQLite · Supabase Edge Functions · RevenueCat</sub></p>
+      <p><a href="https://apps.apple.com/vn/app/tauxlive/id6805797904">App Store</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/tauxlive-showcase">Case study</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nourtd1/chadito-showcase"><img src="assets/work/chadito.webp" alt="Chadito app: listings, home categories and favorites" /></a>
+      <p><strong>Chadito</strong></p>
+      <p>Classifieds marketplace for Chad: cars, housing, jobs and local services, with real-time chat and verified sellers. 4.9★ and 500+ installs on Google Play.</p>
+      <p><sub>React Native · Expo · TypeScript · Firebase</sub></p>
+      <p><a href="https://apps.apple.com/vn/app/chadito/id6757854742">App Store</a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=com.chadito.app">Google Play</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/chadito-showcase">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://autoclaim-ai-tan.vercel.app"><img src="assets/work/autoclaim.webp" alt="AutoClaim AI dashboard with claims pipeline and live feed" /></a>
+      <p><strong>AutoClaim AI</strong></p>
+      <p>Insurance claims automation: Claude agents extract and score each claim, UiPath Maestro orchestrates, humans review only the hard cases. UiPath AgentHack 2026.</p>
+      <p><sub>Next.js · TypeScript · Claude API · UiPath Maestro · Turso</sub></p>
+      <p><a href="https://autoclaim-ai-tan.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/nourtd1/AutoClaim-AI">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-</div>
+**Also shipped:** [Cheikh Ahmad Al-Nour](https://github.com/nourtd1/cheikh-ahmad-al-nour-showcase), an Islamic lectures app with 8,000+ users and 4.8★ on Google Play · [ARTS](https://github.com/nourtd1/ARTS), audit recommendation tracking for the Rwanda Revenue Authority · [AgriScan AI](https://github.com/nourtd1/agriscan-ai), crop-disease detection with agronomist review · [ProofHire](https://github.com/nourtd1/proofhire-frontend), AI talent screening.
 
----
+## Open source
 
-## 👋 About
+**[expo-supabase-offline-starter](https://github.com/nourtd1/expo-supabase-offline-starter)**: the offline-first pattern behind QuickBill, TauxLive and Sentiwatt as a reusable starter. SQLite on the device, a small sync engine to Supabase, last-write-wins enforced by the database, Row Level Security, strict TypeScript and SQL tests.
 
-I build production-ready mobile and web apps for African markets: offline-first, secure by default, with mobile-money payments (MTN MoMo, Airtel Money). I ship to the App Store and Google Play, and I teach what I learn.
+## How I build
 
-## 💼 Roles
+- **Offline first.** Reads and writes hit SQLite; the network is a sync target, not a dependency.
+- **Security in the database.** Row Level Security on every table, no exceptions.
+- **Strict TypeScript.** No `any`, `noUncheckedIndexedAccess` on.
+- **Ship it.** A project is done when it is in the store and people use it.
 
-- **CTO**, Steeven Institute: platform architecture, full-stack development, tech mentorship
-- **Engineering Lead (Assistant) & Technical Trainer**, ChadNova
-- **Co-Founder**, Chadito (classifieds marketplace for Chad)
-- **Founder**, Nour Dev TD (freelance mobile & web studio)
+## Stack
 
-## 🔭 Current focus
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs&theme=light" height="40" alt="TypeScript, React and React Native, Next.js, Tailwind CSS, Node.js" />
+&nbsp;
+<img src="https://skillicons.dev/icons?i=supabase,postgres,sqlite,firebase&theme=light" height="40" alt="Supabase, PostgreSQL, SQLite, Firebase" />
+&nbsp;
+<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi&theme=light" height="40" alt="Python, PyTorch, FastAPI" />
+&nbsp;
+<img src="https://skillicons.dev/icons?i=git,githubactions,vercel,figma&theme=light" height="40" alt="Git, GitHub Actions, Vercel, Figma" />
 
-- 🛠️ Building **Griot**: an AI-powered portfolio platform for African developers
-- 📱 Scaling **Sentiwatt**, **Pro Rently**, **TauxLive** and **Chadito**; maintaining **QuickBill**
-- 📚 Learning: advanced Next.js patterns, networking & cybersecurity (Kali Linux), Kinyarwanda
-- 🎯 Open to freelance clients worldwide and to funded Master's programs in Software Engineering
-- 💬 Ask me about: React Native performance, strict TypeScript, Supabase RLS, publishing apps to the stores
+<sub>Also Expo, EAS, RevenueCat, MTN MoMo and Airtel Money APIs, ONNX Runtime, ESP32 firmware in C++.</sub>
 
-## 🧭 Engineering principles
+## Credentials
 
-- 🛡️ **Zero `any`**: strict TypeScript everywhere. Fewer runtime errors, better DX.
-- 🔒 **Security by default**: Supabase Row Level Security on every table, no exceptions.
-- 📶 **Offline-first**: SQLite locally, synced to Supabase when online. Built for unreliable networks.
+Harvard [CS50x](https://cs50.harvard.edu/certificates/9c987fc1-fd20-4798-8428-9c1e4aa0d731) · [CS50P](https://cs50.harvard.edu/certificates/54ec8143-97b9-431a-a288-1254368dc6da) · [CS50R](https://cs50.harvard.edu/certificates/b92c2302-a441-42b9-83c1-40842d0eef99) &nbsp;·&nbsp; Hackathons: UiPath AgentHack 2026, Hanga Pitchfest 2026, Frontiers GenAI Hackathon Rwanda, Umurava AI Hackathon
 
-## 🛠️ Tech stack
+## Teaching
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+I publish long-form tutorials in French for African developers: shipping apps to the App Store and Google Play, React Native with Supabase, and hands-on security. [YouTube](https://youtube.com/@callme_nour) · [TikTok](https://www.tiktok.com/@callme_nour)
 
-## 🚀 Featured projects
+<br />
 
-> Source code is private. Each project has a public showcase with screenshots and architecture.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nourtd1/nourtd1/output/snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/nourtd1/nourtd1/output/snake-light.svg" alt="Animated snake eating nourtd1's GitHub contribution graph" />
+</picture>
 
-| Project | Status | What it is | Get it |
-|---|---|---|---|
-| [**Sentiwatt**](https://github.com/nourtd1/sentiwatt-showcase) | 🟢 Live on iOS + web | AI predictive maintenance for industrial machines: ESP32-S3 sensors, 1D CNN + autoencoder (ONNX, < 50 ms), Next.js dashboard and React Native app for technicians. | [App Store](https://apps.apple.com/vn/app/sentiwatt/id6835165389) · [Web](https://sentiwatt-web.vercel.app/login) |
-| [**Pro Rently**](https://github.com/nourtd1/rently-showcase) | 🟢 Live on iOS | Rental marketplace for Kigali & Gisenyi, no brokers: Google Maps tracking, real-time audio translation, freemium model with MoMo payments. | [App Store](https://apps.apple.com/vn/app/pro-rently/id6760939926) |
-| [**QuickBill**](https://github.com/nourtd1/quickbill-showcase) | 🟢 Live on iOS | Offline-first invoicing & mini-CRM for small businesses and freelancers. SQLite ↔ Supabase sync, on-device receipt OCR. | [App Store](https://apps.apple.com/vn/app/quickbill-offline-invoices/id6761717499) |
-| [**Chadito**](https://github.com/nourtd1/chadito-showcase) | 🟢 Live on iOS & Android | Classifieds marketplace for Chad with real-time chat, verified sellers, ratings and merchant storefronts. 500+ downloads on Google Play. | [App Store](https://apps.apple.com/vn/app/chadito/id6757854742) · [Google Play](https://play.google.com/store/apps/details?id=com.chadito.app) |
-| [**TauxLive**](https://github.com/nourtd1/tauxlive-showcase) | 🟢 Live on iOS | Offline-first currency converter for Africa and the world: parallel rates and Mobile Money fee comparison. | [App Store](https://apps.apple.com/vn/app/tauxlive/id6805797904) |
-| [**Cheikh Ahmad Al-Nour**](https://github.com/nourtd1/cheikh-ahmad-al-nour-showcase) | 🟢 Live on Android | Lectures app with 8,000+ users (4.8★), ad monetization and a formal maintenance agreement. | [Google Play](https://play.google.com/store/apps/details?id=com.nourtd1.cheikhahmadalnour) |
-| [**Griot**](https://github.com/nourtd1/griot-showcase) | 🟡 In development | AI-powered portfolio platform for African developers. | Coming soon |
-
-**Hackathons:** Frontiers GenAI Hackathon Rwanda (AgriScan AI: multilingual crop-disease detection with agronomist verification) · Umurava AI Hackathon (ProofHire: AI talent screening) · Kenda (urban mobility app) · Kaminuza Hub (platform for Rwandan students)
-
-## 🧩 Open source
-
-| Project | What it is |
-|---|---|
-| [**expo-supabase-offline-starter**](https://github.com/nourtd1/expo-supabase-offline-starter) | The offline-first pattern behind QuickBill, TauxLive and Sentiwatt as a reusable starter: SQLite on device, sync to Supabase with last-write-wins and RLS, strict TypeScript, tested SQL. |
-| [**AutoClaim AI**](https://github.com/nourtd1/AutoClaim-AI) | UiPath hackathon entry: 6-stage insurance-claims pipeline with Claude extraction, risk scoring and human review. [Live demo](https://autoclaim-ai-tan.vercel.app) |
-
-## 🎥 Content & mentorship
-
-*"To teach is to learn twice."*
-
-Long-form tutorials for francophone African developers: publishing apps to Google Play & the App Store, building with React Native and Supabase, and hands-on cybersecurity with Kali Linux.
-
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@callme_nour)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@callme_nour)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nourrmind)
-
-## 🧠 Beyond the keyboard
-
-- 🏋️ Strength training for 16+ months: the discipline carries over to mastering complex codebases
-- 📖 Psychology & personal development
-- ⚔️ High fantasy: Warcraft, The Witcher, The Wheel of Time
-- 🇷🇼 Learning Kinyarwanda to connect with the local community
-
-## 🏆 Certifications
-
-<div align="center">
-
-[![CS50x](https://img.shields.io/badge/Harvard_CS50x-Introduction_to_Computer_Science-A51C30?style=for-the-badge&logo=harvard&logoColor=white)](https://cs50.harvard.edu/certificates/9c987fc1-fd20-4798-8428-9c1e4aa0d731)
-[![CS50P](https://img.shields.io/badge/Harvard_CS50P-Programming_with_Python-A51C30?style=for-the-badge&logo=python&logoColor=white)](https://cs50.harvard.edu/certificates/54ec8143-97b9-431a-a288-1254368dc6da)
-[![CS50R](https://img.shields.io/badge/Harvard_CS50R-Programming_with_R-A51C30?style=for-the-badge&logo=r&logoColor=white)](https://cs50.harvard.edu/certificates/b92c2302-a441-42b9-83c1-40842d0eef99)
-
-</div>
-
-| Certificate | Issuer | Verify |
-|---|---|---|
-| **CS50x**: Introduction to Computer Science | Harvard University (CS50) | [View certificate](https://cs50.harvard.edu/certificates/9c987fc1-fd20-4798-8428-9c1e4aa0d731) |
-| **CS50P**: Introduction to Programming with Python | Harvard University (CS50) | [View certificate](https://cs50.harvard.edu/certificates/54ec8143-97b9-431a-a288-1254368dc6da) |
-| **CS50R**: Introduction to Programming with R | Harvard University (CS50) | [View certificate](https://cs50.harvard.edu/certificates/b92c2302-a441-42b9-83c1-40842d0eef99) |
-
-> CS50x final project: **QuickBill**, an offline-first mobile CRM, now live on the App Store.
-
-## 📊 Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nourtd1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="48%" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nourtd1&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top languages" />
-</div>
+<p align="center"><sub>Open to freelance work and to funded Master's programs in Software Engineering &nbsp;·&nbsp; <a href="mailto:nourdevtd@gmail.com">nourdevtd@gmail.com</a></sub></p>

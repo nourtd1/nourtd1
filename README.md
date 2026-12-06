@@ -31,7 +31,7 @@ I build production-ready mobile and web apps for African markets: offline-first,
 ## 🔭 Current focus
 
 - 🛠️ Building **Griot**: an AI-powered portfolio platform for African developers
-- 📱 Scaling **Pro Rently**, **TauxLive** and **Chadito**; maintaining **QuickBill**
+- 📱 Scaling **Sentiwatt**, **Pro Rently**, **TauxLive** and **Chadito**; maintaining **QuickBill**
 - 📚 Learning: advanced Next.js patterns, networking & cybersecurity (Kali Linux), Kinyarwanda
 - 🎯 Open to freelance clients worldwide and to funded Master's programs in Software Engineering
 - 💬 Ask me about: React Native performance, strict TypeScript, Supabase RLS, publishing apps to the stores
@@ -68,14 +68,22 @@ I build production-ready mobile and web apps for African markets: offline-first,
 
 | Project | Status | What it is | Get it |
 |---|---|---|---|
+| [**Sentiwatt**](https://github.com/nourtd1/sentiwatt-showcase) | 🟢 Live on iOS + web | AI predictive maintenance for industrial machines: ESP32-S3 sensors, 1D CNN + autoencoder (ONNX, < 50 ms), Next.js dashboard and React Native app for technicians. | [App Store](https://apps.apple.com/vn/app/sentiwatt/id6835165389) · [Web](https://sentiwatt-web.vercel.app/login) |
 | [**Pro Rently**](https://github.com/nourtd1/rently-showcase) | 🟢 Live on iOS | Rental marketplace for Kigali & Gisenyi, no brokers: Google Maps tracking, real-time audio translation, freemium model with MoMo payments. | [App Store](https://apps.apple.com/vn/app/pro-rently/id6760939926) |
 | [**QuickBill**](https://github.com/nourtd1/quickbill-showcase) | 🟢 Live on iOS | Offline-first invoicing & mini-CRM for small businesses and freelancers. SQLite ↔ Supabase sync, on-device receipt OCR. | [App Store](https://apps.apple.com/vn/app/quickbill-offline-invoices/id6761717499) |
 | [**Chadito**](https://github.com/nourtd1/chadito-showcase) | 🟢 Live on iOS & Android | Classifieds marketplace for Chad with real-time chat, verified sellers, ratings and merchant storefronts. 500+ downloads on Google Play. | [App Store](https://apps.apple.com/vn/app/chadito/id6757854742) · [Google Play](https://play.google.com/store/apps/details?id=com.chadito.app) |
 | [**TauxLive**](https://github.com/nourtd1/tauxlive-showcase) | 🟢 Live on iOS | Offline-first currency converter for Africa and the world: parallel rates and Mobile Money fee comparison. | [App Store](https://apps.apple.com/vn/app/tauxlive/id6805797904) |
-| [**Cheikh Ahmad Al-Nour**](https://github.com/nourtd1/cheikh-ahmad-al-nour-showcase) | 🟢 Live on Android | Lectures app with 6,000+ active users, ad monetization and a formal maintenance agreement. | [Google Play](https://play.google.com/store/apps/details?id=com.nourtd1.cheikhahmadalnour) |
+| [**Cheikh Ahmad Al-Nour**](https://github.com/nourtd1/cheikh-ahmad-al-nour-showcase) | 🟢 Live on Android | Lectures app with 8,000+ users (4.8★), ad monetization and a formal maintenance agreement. | [Google Play](https://play.google.com/store/apps/details?id=com.nourtd1.cheikhahmadalnour) |
 | [**Griot**](https://github.com/nourtd1/griot-showcase) | 🟡 In development | AI-powered portfolio platform for African developers. | Coming soon |
 
 **Hackathons:** Frontiers GenAI Hackathon Rwanda (AgriScan AI: multilingual crop-disease detection with agronomist verification) · Umurava AI Hackathon (ProofHire: AI talent screening) · Kenda (urban mobility app) · Kaminuza Hub (platform for Rwandan students)
+
+## 🧩 Open source
+
+| Project | What it is |
+|---|---|
+| [**expo-supabase-offline-starter**](https://github.com/nourtd1/expo-supabase-offline-starter) | The offline-first pattern behind QuickBill, TauxLive and Sentiwatt as a reusable starter: SQLite on device, sync to Supabase with last-write-wins and RLS, strict TypeScript, tested SQL. |
+| [**AutoClaim AI**](https://github.com/nourtd1/AutoClaim-AI) | UiPath hackathon entry: 6-stage insurance-claims pipeline with Claude extraction, risk scoring and human review. [Live demo](https://autoclaim-ai-tan.vercel.app) |
 
 ## 🎥 Content & mentorship
 
@@ -98,17 +106,17 @@ Long-form tutorials for francophone African developers: publishing apps to Googl
 
 <div align="center">
 
-[![CS50x](https://img.shields.io/badge/Harvard_CS50x-Introduction_to_Computer_Science-A51C30?style=for-the-badge&logo=harvard&logoColor=white)](LIEN_CERTIFICAT_CS50X)
-[![CS50P](https://img.shields.io/badge/Harvard_CS50P-Programming_with_Python-A51C30?style=for-the-badge&logo=python&logoColor=white)](LIEN_CERTIFICAT_CS50P)
-[![CS50R](https://img.shields.io/badge/Harvard_CS50R-Programming_with_R-A51C30?style=for-the-badge&logo=r&logoColor=white)](LIEN_CERTIFICAT_CS50R)
+[![CS50x](https://img.shields.io/badge/Harvard_CS50x-Introduction_to_Computer_Science-A51C30?style=for-the-badge&logo=harvard&logoColor=white)](https://cs50.harvard.edu/certificates/9c987fc1-fd20-4798-8428-9c1e4aa0d731)
+[![CS50P](https://img.shields.io/badge/Harvard_CS50P-Programming_with_Python-A51C30?style=for-the-badge&logo=python&logoColor=white)](https://cs50.harvard.edu/certificates/54ec8143-97b9-431a-a288-1254368dc6da)
+[![CS50R](https://img.shields.io/badge/Harvard_CS50R-Programming_with_R-A51C30?style=for-the-badge&logo=r&logoColor=white)](https://cs50.harvard.edu/certificates/b92c2302-a441-42b9-83c1-40842d0eef99)
 
 </div>
 
 | Certificate | Issuer | Verify |
 |---|---|---|
-| **CS50x**: Introduction to Computer Science | Harvard University (CS50) | [View certificate](LIEN_CERTIFICAT_CS50X) |
-| **CS50P**: Introduction to Programming with Python | Harvard University (CS50) | [View certificate](LIEN_CERTIFICAT_CS50P) |
-| **CS50R**: Introduction to Programming with R | Harvard University (CS50) | [View certificate](LIEN_CERTIFICAT_CS50R) |
+| **CS50x**: Introduction to Computer Science | Harvard University (CS50) | [View certificate](https://cs50.harvard.edu/certificates/9c987fc1-fd20-4798-8428-9c1e4aa0d731) |
+| **CS50P**: Introduction to Programming with Python | Harvard University (CS50) | [View certificate](https://cs50.harvard.edu/certificates/54ec8143-97b9-431a-a288-1254368dc6da) |
+| **CS50R**: Introduction to Programming with R | Harvard University (CS50) | [View certificate](https://cs50.harvard.edu/certificates/b92c2302-a441-42b9-83c1-40842d0eef99) |
 
 > CS50x final project: **QuickBill**, an offline-first mobile CRM, now live on the App Store.
 
